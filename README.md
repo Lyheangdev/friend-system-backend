@@ -1,0 +1,1 @@
+# bare-typescript-express
